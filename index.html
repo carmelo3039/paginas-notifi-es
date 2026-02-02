@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <title>Frontend Mentor | Notifications page</title>
+</head>
+
+<body>
+  <main class="container">
+    <header class="notifications-header">
+      <div class="header-title-wrapper">
+        <h1 class="notifications-title">Notifications</h1>
+        <span class="unread-badge" id="unreadCount">3</span>
+      </div>
+      <button type="button" class="mark-all-read" id="markAllRead">Mark all as read</button>
+    </header>
+
+    <ul class="notifications-list">
+      <!-- Notificação 1 - Não lida -->
+      <li class="notification-item unread" data-id="1">
+        <img src="./assets/images/avatar-mark-webber.webp" alt="Mark Webber" class="notification-avatar">
+        <div class="notification-content">
+          <p class="notification-text">
+            <span class="user-name">Mark Webber</span> reacted to your recent post <a href="#" class="notification-link">My first tournament today!</a>
+            <span class="notification-dot" aria-hidden="true"></span>
+          </p>
+          <span class="notification-time">1m ago</span>
+        </div>
+      </li>
+
+      <!-- Notificação 2 - Não lida -->
+      <li class="notification-item unread" data-id="2">
+        <img src="./assets/images/avatar-angela-gray.webp" alt="Angela Gray" class="notification-avatar">
+        <div class="notification-content">
+          <p class="notification-text">
+            <a href="#" class="user-name">Angela Gray</a> followed you
+            <span class="notification-dot" aria-hidden="true"></span>
+          </p>
+          <span class="notification-time">5m ago</span>
+        </div>
+      </li>
+
+      <!-- Notificação 3 - Não lida -->
+      <li class="notification-item unread" data-id="3">
+        <img src="./assets/images/avatar-jacob-thompson.webp" alt="Jacob Thompson" class="notification-avatar">
+        <div class="notification-content">
+          <p class="notification-text">
+            <span class="user-name">Jacob Thompson</span> has joined your group <a href="#" class="notification-link">Chess Club</a>
+            <span class="notification-dot" aria-hidden="true"></span>
+          </p>
+          <span class="notification-time">1 day ago</span>
+        </div>
+      </li>
+
+      <!-- Notificação 4 - Lida (mensagem privada) -->
+      <li class="notification-item" data-id="4">
+        <img src="./assets/images/avatar-rizky-hasanuddin.webp" alt="Rizky Hasanuddin" class="notification-avatar">
+        <div class="notification-content notification-with-message">
+          <p class="notification-text">
+            <span class="user-name">Rizky Hasanuddin</span> sent you a private message
+          </p>
+          <span class="notification-time">5 days ago</span>
+          <a href="#" class="private-message">
+            Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and I'm already having lots of fun and improving my game.
+          </a>
+        </div>
+      </li>
+
+      <!-- Notificação 5 - Lida (comentário em foto) -->
+      <li class="notification-item notification-with-picture" data-id="5">
+        <img src="./assets/images/avatar-kimberly-smith.webp" alt="Kimberly Smith" class="notification-avatar">
+        <div class="notification-content">
+          <p class="notification-text">
+            <span class="user-name">Kimberly Smith</span> commented on your picture
+          </p>
+          <span class="notification-time">1 week ago</span>
+        </div>
+        <a href="#" class="notification-picture" aria-label="Ver imagem">
+          <img src="./assets/images/image-chess.webp" alt="Imagem comentada">
+        </a>
+      </li>
+
+      <!-- Notificação 6 - Lida -->
+      <li class="notification-item" data-id="6">
+        <img src="./assets/images/avatar-nathan-peterson.webp" alt="Nathan Peterson" class="notification-avatar">
+        <div class="notification-content">
+          <p class="notification-text">
+            <span class="user-name">Nathan Peterson</span> reacted to your recent post <a href="#" class="notification-link">5 end-game strategies to increase your win rate</a>
+          </p>
+          <span class="notification-time">2 weeks ago</span>
+        </div>
+      </li>
+
+      <!-- Notificação 7 - Lida -->
+      <li class="notification-item" data-id="7">
+        <img src="./assets/images/avatar-anna-kim.webp" alt="Anna Kim" class="notification-avatar">
+        <div class="notification-content">
+          <p class="notification-text">
+            <span class="user-name">Anna Kim</span> left the group <a href="#" class="notification-link">Chess Club</a>
+          </p>
+          <span class="notification-time">2 weeks ago</span>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
